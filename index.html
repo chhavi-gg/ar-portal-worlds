@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR Portal Worlds</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="view"></div>
+<div id="ui">
+  <header><h1>Open a door to somewhere else</h1><p id="status" role="status"></p></header>
+  <footer>
+    <div id="worlds" role="group" aria-label="World"></div>
+    <button id="walk">Hold to walk</button>
+    <button id="ar" hidden>Open it in my room</button>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
