@@ -6,6 +6,14 @@ Open a door in your living room and walk through it into another world. Turn aro
 
 ![A doorway in a room, with a glowing mushroom garden beyond it](docs/garden.jpg)
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Anyone who wants to be surprised by AR, and people who like making worlds |
+| **Know first** | Nothing to try it. JavaScript and some 3D to change it |
+| **Why it matters** | It shows what AR can do that a photo or a video can't: you walk in yourself |
+| **At the end** | You understand how one doorway can hide a whole world |
+| **Time and cost** | 2 minutes to try, a weekend or more to change. Free |
+
 | Sunset dunes | Inside the garden | Looking back at the room |
 |---|---|---|
 | ![Desert at sunset through a door](docs/dunes.jpg) | ![Giant glowing mushrooms under a moon](docs/inside.jpg) | ![The room seen through the door from the garden](docs/look-back.jpg) |
@@ -19,6 +27,20 @@ Open a door in your living room and walk through it into another world. Turn aro
 | iPhone | The preview works. Safari doesn't offer browser AR for this yet |
 
 Clear some space first. You really will be walking.
+
+## Three ideas to try
+
+- **Easy:** Change the colours of the sky and the ground.
+- **Medium:** Build a new world with five objects, such as an underwater room.
+- **Harder:** Use the door to tell a story, such as the same street 100 years ago.
+
+## Where this is used at work
+
+Museums, film launches and tourism projects use portals to put people inside a place.
+
+## Next step
+
+Learn the basics behind it in [three.js, Step by Step](https://github.com/chhavi-gg/threejs-step-by-step), or see the whole route in [the AR/VR path](https://github.com/chhavi-gg/xr-developer-roadmap).
 
 ## How it works
 
